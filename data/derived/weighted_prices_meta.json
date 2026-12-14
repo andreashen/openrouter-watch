@@ -1,8 +1,8 @@
 {
-  "requested": 702,
-  "fetched_ok": 535,
+  "requested": 709,
+  "fetched_ok": 539,
   "fetched_failed": 0,
-  "missing_permaslug": 167,
-  "non_null": 423,
-  "refreshed_at": "2026-12-07T09:47:36Z"
+  "missing_permaslug": 170,
+  "non_null": 420,
+  "refreshed_at": "2026-12-14T15:35:47Z"
 }
