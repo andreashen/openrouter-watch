@@ -36,29 +36,29 @@
   },
   {
     "model_id": "aion-labs/aion-3.0",
-    "weighted_avg_input_price_usd_per_1m": 1.5109,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.5631,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "aion-labs/aion-3.0-20260707"
   },
   {
     "model_id": "aion-labs/aion-3.0-mini",
-    "weighted_avg_input_price_usd_per_1m": 0.286,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2668,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "aion-labs/aion-3.0-mini-20260707"
   },
   {
     "model_id": "aion-labs/aion-3.5",
-    "weighted_avg_input_price_usd_per_1m": 1.3959,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 1.2422,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "aion-labs/aion-3.5-20260923"
   },
   {
     "model_id": "aion-labs/aion-3.5-mini",
-    "weighted_avg_input_price_usd_per_1m": 0.3138,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3251,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "aion-labs/aion-3.5-mini-20260923"
   },
@@ -106,8 +106,8 @@
   },
   {
     "model_id": "amazon/ergo-1.0",
-    "weighted_avg_input_price_usd_per_1m": 0.0988,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0669,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "amazon/ergo-1.0-20261201"
   },
@@ -183,15 +183,15 @@
   },
   {
     "model_id": "anthropic/claude-fable-5",
-    "weighted_avg_input_price_usd_per_1m": 3.9141,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 7.3546,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-5-fable-20260609"
   },
   {
     "model_id": "anthropic/claude-fable-5.1",
-    "weighted_avg_input_price_usd_per_1m": 1.8644,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 2.33,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-fable-5.1-20260831"
   },
@@ -211,8 +211,8 @@
   },
   {
     "model_id": "anthropic/claude-haiku-4.5",
-    "weighted_avg_input_price_usd_per_1m": 0.7176,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.8509,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-4.5-haiku-20251001"
   },
@@ -225,8 +225,8 @@
   },
   {
     "model_id": "anthropic/claude-haiku-5.5",
-    "weighted_avg_input_price_usd_per_1m": 0.078,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0759,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-haiku-5.5-20261007"
   },
@@ -246,8 +246,8 @@
   },
   {
     "model_id": "anthropic/claude-opus-4.1",
-    "weighted_avg_input_price_usd_per_1m": 13.8044,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 12.9235,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-4.1-opus-20250805"
   },
@@ -260,8 +260,8 @@
   },
   {
     "model_id": "anthropic/claude-opus-4.5",
-    "weighted_avg_input_price_usd_per_1m": 2.7095,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 3.0794,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-4.5-opus-20251124"
   },
@@ -274,8 +274,8 @@
   },
   {
     "model_id": "anthropic/claude-opus-4.6",
-    "weighted_avg_input_price_usd_per_1m": 1.9928,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 2.5667,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-4.6-opus-20260205"
   },
@@ -295,8 +295,8 @@
   },
   {
     "model_id": "anthropic/claude-opus-4.7",
-    "weighted_avg_input_price_usd_per_1m": 2.1678,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 2.8511,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-4.7-opus-20260416"
   },
@@ -316,8 +316,8 @@
   },
   {
     "model_id": "anthropic/claude-opus-4.8",
-    "weighted_avg_input_price_usd_per_1m": 1.5412,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 2.1912,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-4.8-opus-20260528"
   },
@@ -337,8 +337,8 @@
   },
   {
     "model_id": "anthropic/claude-opus-5",
-    "weighted_avg_input_price_usd_per_1m": 1.826,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.4724,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-opus-5-20260723"
   },
@@ -351,8 +351,8 @@
   },
   {
     "model_id": "anthropic/claude-opus-5.5",
-    "weighted_avg_input_price_usd_per_1m": 0.5939,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.6775,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-opus-5.5-20260921"
   },
@@ -379,8 +379,8 @@
   },
   {
     "model_id": "anthropic/claude-sonnet-4.5",
-    "weighted_avg_input_price_usd_per_1m": 1.6816,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.9703,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-4.5-sonnet-20250929"
   },
@@ -393,8 +393,8 @@
   },
   {
     "model_id": "anthropic/claude-sonnet-4.6",
-    "weighted_avg_input_price_usd_per_1m": 1.4477,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.3214,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-4.6-sonnet-20260217"
   },
@@ -407,15 +407,15 @@
   },
   {
     "model_id": "anthropic/claude-sonnet-5",
-    "weighted_avg_input_price_usd_per_1m": 0.6842,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4893,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-sonnet-5-20260630"
   },
   {
     "model_id": "anthropic/claude-sonnet-5.5",
-    "weighted_avg_input_price_usd_per_1m": 0.5322,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.6433,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "anthropic/claude-sonnet-5.5-20260928"
   },
@@ -652,15 +652,15 @@
   },
   {
     "model_id": "deepseek/deepseek-chat",
-    "weighted_avg_input_price_usd_per_1m": 0.2949,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.286,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "deepseek/deepseek-chat-v3"
   },
   {
     "model_id": "deepseek/deepseek-chat-v3-0324",
-    "weighted_avg_input_price_usd_per_1m": 0.2855,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2594,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "deepseek/deepseek-chat-v3-0324"
   },
@@ -680,8 +680,8 @@
   },
   {
     "model_id": "deepseek/deepseek-r1-0528",
-    "weighted_avg_input_price_usd_per_1m": 0.4603,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4745,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "deepseek/deepseek-r1-0528"
   },
@@ -708,8 +708,8 @@
   },
   {
     "model_id": "deepseek/deepseek-v3.2",
-    "weighted_avg_input_price_usd_per_1m": 0.1833,
-    "weighted_price_fetched_at": "2026-11-30T09:49:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1922,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "deepseek/deepseek-v3.2-20251201"
   },
@@ -736,8 +736,8 @@
   },
   {
     "model_id": "deepseek/deepseek-v4-flash-0731",
-    "weighted_avg_input_price_usd_per_1m": 0.0455,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0409,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "deepseek/deepseek-v4-flash-20260731"
   },
@@ -757,8 +757,8 @@
   },
   {
     "model_id": "deepseek/deepseek-v4-flash-vision-exp",
-    "weighted_avg_input_price_usd_per_1m": 0.0337,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0414,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "deepseek/deepseek-v4-flash-vision-exp-20260821"
   },
@@ -771,15 +771,15 @@
   },
   {
     "model_id": "deepseek/deepseek-v4-pro",
-    "weighted_avg_input_price_usd_per_1m": 0.2887,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3208,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "deepseek/deepseek-v4-pro-20260423"
   },
   {
     "model_id": "deepseek/deepseek-v4-pro-0813",
-    "weighted_avg_input_price_usd_per_1m": 0.2857,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3088,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "deepseek/deepseek-v4-pro-20260813"
   },
@@ -792,8 +792,8 @@
   },
   {
     "model_id": "deepseek/deepseek-v4.1-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.0207,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.023,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "deepseek/deepseek-v4.1-flash-20260910"
   },
@@ -819,6 +819,13 @@
     "permaslug": "deepseek/deepseek-v4.1-flash-20261214"
   },
   {
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": null
+  },
+  {
     "model_id": "deepseek/deepseek-v4.1-flash:batch",
     "weighted_avg_input_price_usd_per_1m": null,
     "weighted_price_fetched_at": "2026-09-28T06:50:33Z",
@@ -834,8 +841,8 @@
   },
   {
     "model_id": "elorian/glimpse",
-    "weighted_avg_input_price_usd_per_1m": 0.456,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2713,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "elorian/glimpse-20261016"
   },
@@ -848,8 +855,8 @@
   },
   {
     "model_id": "fireworks/ember-1",
-    "weighted_avg_input_price_usd_per_1m": 0.5447,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 2.0159,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "fireworks/ember-1-20260923"
   },
@@ -883,8 +890,8 @@
   },
   {
     "model_id": "google/gemini-2.5-flash-lite",
-    "weighted_avg_input_price_usd_per_1m": 0.058,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0647,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-2.5-flash-lite"
   },
@@ -939,8 +946,8 @@
   },
   {
     "model_id": "google/gemini-3-flash-preview",
-    "weighted_avg_input_price_usd_per_1m": 0.2431,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2285,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3-flash-preview-20251217"
   },
@@ -953,15 +960,15 @@
   },
   {
     "model_id": "google/gemini-3-pro-image",
-    "weighted_avg_input_price_usd_per_1m": 1.6339,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.4604,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3-pro-image-20260528"
   },
   {
     "model_id": "google/gemini-3-pro-image-preview",
-    "weighted_avg_input_price_usd_per_1m": 1.8805,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.845,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3-pro-image-preview-20251120"
   },
@@ -981,8 +988,8 @@
   },
   {
     "model_id": "google/gemini-3.1-flash-lite",
-    "weighted_avg_input_price_usd_per_1m": 0.1729,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1705,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3.1-flash-lite-20260507"
   },
@@ -995,8 +1002,8 @@
   },
   {
     "model_id": "google/gemini-3.1-flash-lite-preview",
-    "weighted_avg_input_price_usd_per_1m": 0.1596,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1045,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3.1-flash-lite-preview-20260303"
   },
@@ -1009,15 +1016,15 @@
   },
   {
     "model_id": "google/gemini-3.1-pro-preview",
-    "weighted_avg_input_price_usd_per_1m": 1.4263,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.3496,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3.1-pro-preview-20260219"
   },
   {
     "model_id": "google/gemini-3.1-pro-preview-customtools",
-    "weighted_avg_input_price_usd_per_1m": 0.8445,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.3218,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3.1-pro-preview-customtools-20260219"
   },
@@ -1030,15 +1037,15 @@
   },
   {
     "model_id": "google/gemini-3.5-flash",
-    "weighted_avg_input_price_usd_per_1m": 1.1394,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.2539,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3.5-flash-20260519"
   },
   {
     "model_id": "google/gemini-3.5-flash-lite",
-    "weighted_avg_input_price_usd_per_1m": 0.2234,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2435,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3.5-flash-lite-20260721"
   },
@@ -1058,8 +1065,8 @@
   },
   {
     "model_id": "google/gemini-3.6-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.4423,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3989,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3.6-flash-20260721"
   },
@@ -1072,8 +1079,8 @@
   },
   {
     "model_id": "google/gemini-3.7-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.4063,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3905,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3.7-flash-20260813"
   },
@@ -1086,8 +1093,8 @@
   },
   {
     "model_id": "google/gemini-3.8-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.3257,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3323,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-3.8-flash-20260902"
   },
@@ -1100,8 +1107,8 @@
   },
   {
     "model_id": "google/gemini-4-argon",
-    "weighted_avg_input_price_usd_per_1m": 1.5609,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.512,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-4-argon-20261013"
   },
@@ -1114,24 +1121,31 @@
   },
   {
     "model_id": "google/gemini-4-carbon",
-    "weighted_avg_input_price_usd_per_1m": 0.9438,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.8055,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-4-carbon-20261110"
   },
   {
     "model_id": "google/gemini-4-hydrogen",
-    "weighted_avg_input_price_usd_per_1m": 0.4149,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3693,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-4-hydrogen-20261112"
   },
   {
     "model_id": "google/gemini-4-neon",
-    "weighted_avg_input_price_usd_per_1m": 0.4174,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4365,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemini-4-neon-20261118"
+  },
+  {
+    "model_id": "google/gemini-helium",
+    "weighted_avg_input_price_usd_per_1m": 0.295,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": "google/gemini-helium-20261218"
   },
   {
     "model_id": "google/gemini-nano-banana-2.1",
@@ -1156,22 +1170,22 @@
   },
   {
     "model_id": "google/gemma-3-12b-it",
-    "weighted_avg_input_price_usd_per_1m": 0.0543,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0531,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemma-3-12b-it"
   },
   {
     "model_id": "google/gemma-3-27b-it",
-    "weighted_avg_input_price_usd_per_1m": 0.0679,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0812,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemma-3-27b-it"
   },
   {
     "model_id": "google/gemma-3-4b-it",
-    "weighted_avg_input_price_usd_per_1m": 0.0435,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.041,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemma-3-4b-it"
   },
@@ -1184,8 +1198,8 @@
   },
   {
     "model_id": "google/gemma-4-26b-a4b-it",
-    "weighted_avg_input_price_usd_per_1m": 0.0759,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0642,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemma-4-26b-a4b-it-20260403"
   },
@@ -1197,9 +1211,16 @@
     "permaslug": null
   },
   {
+    "model_id": "google/gemma-4-26b-a4b-it:tee",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": null
+  },
+  {
     "model_id": "google/gemma-4-31b-it",
-    "weighted_avg_input_price_usd_per_1m": 0.1148,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1199,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "google/gemma-4-31b-it-20260402"
   },
@@ -1214,6 +1235,13 @@
     "model_id": "google/gemma-4-31b-it:free",
     "weighted_avg_input_price_usd_per_1m": null,
     "weighted_price_fetched_at": "2026-07-19T10:18:35Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": null
+  },
+  {
+    "model_id": "google/gemma-4-31b-it:tee",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": null
   },
@@ -1254,8 +1282,8 @@
   },
   {
     "model_id": "ibm-granite/granite-4.2-8b",
-    "weighted_avg_input_price_usd_per_1m": 0.0382,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0335,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "ibm-granite/granite-4.2-8b-20260831"
   },
@@ -1303,8 +1331,8 @@
   },
   {
     "model_id": "inclusionai/ling-3.0-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.0169,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0113,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "inclusionai/ling-3.0-flash-20260723"
   },
@@ -1338,8 +1366,8 @@
   },
   {
     "model_id": "inclusionai/ling-3.0-flash-vl",
-    "weighted_avg_input_price_usd_per_1m": 0.0347,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "inclusionai/ling-3.0-flash-vl-20260910"
   },
@@ -1373,22 +1401,22 @@
   },
   {
     "model_id": "inclusionai/ling-3.1-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.1146,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0337,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "inclusionai/ling-3.1-flash-20261002"
   },
   {
     "model_id": "inclusionai/ling-3.2-air",
-    "weighted_avg_input_price_usd_per_1m": 0.3877,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2783,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "inclusionai/ling-3.2-air-20261125"
   },
   {
     "model_id": "inclusionai/ling-3.2-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.1135,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.11,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "inclusionai/ling-3.2-flash-20261113"
   },
@@ -1401,8 +1429,8 @@
   },
   {
     "model_id": "inclusionai/lingsante-3.1-air-vl",
-    "weighted_avg_input_price_usd_per_1m": 0.0638,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0489,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "inclusionai/lingsante-3.1-air-vl-20261126"
   },
@@ -1506,15 +1534,15 @@
   },
   {
     "model_id": "liquid/lfm-2.5-24b-a2b",
-    "weighted_avg_input_price_usd_per_1m": 0.0261,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.032,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "liquid/lfm-2.5-24b-a2b-20261012"
   },
   {
     "model_id": "liquid/lfm-3-1.7b",
-    "weighted_avg_input_price_usd_per_1m": 0.0351,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.039,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "liquid/lfm-3-1.7b-20261106"
   },
@@ -1555,8 +1583,8 @@
   },
   {
     "model_id": "meta-llama/llama-3.1-8b-instruct",
-    "weighted_avg_input_price_usd_per_1m": 0.1031,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0486,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "meta-llama/llama-3.1-8b-instruct"
   },
@@ -1590,8 +1618,8 @@
   },
   {
     "model_id": "meta-llama/llama-3.3-70b-instruct",
-    "weighted_avg_input_price_usd_per_1m": 0.4515,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3558,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "meta-llama/llama-3.3-70b-instruct"
   },
@@ -1604,15 +1632,15 @@
   },
   {
     "model_id": "meta-llama/llama-4-maverick",
-    "weighted_avg_input_price_usd_per_1m": 0.3016,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3059,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "meta-llama/llama-4-maverick-17b-128e-instruct"
   },
   {
     "model_id": "meta-llama/llama-4-scout",
-    "weighted_avg_input_price_usd_per_1m": 0.1014,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1181,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "meta-llama/llama-4-scout-17b-16e-instruct"
   },
@@ -1625,17 +1653,24 @@
   },
   {
     "model_id": "meta-llama/llama-guard-4-12b",
-    "weighted_avg_input_price_usd_per_1m": 0.1744,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1763,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "meta-llama/llama-guard-4-12b"
   },
   {
     "model_id": "meta/muse-ember",
-    "weighted_avg_input_price_usd_per_1m": 0.0502,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0242,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "meta/muse-ember-20261109"
+  },
+  {
+    "model_id": "meta/muse-ember-1.1",
+    "weighted_avg_input_price_usd_per_1m": 0.0054,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": "meta/muse-ember-1.1-20261208"
   },
   {
     "model_id": "meta/muse-ember-1.1:free",
@@ -1645,9 +1680,16 @@
     "permaslug": null
   },
   {
+    "model_id": "meta/muse-glimmer-1.5",
+    "weighted_avg_input_price_usd_per_1m": 0.0781,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": "meta/muse-glimmer-1.5-20261218"
+  },
+  {
     "model_id": "meta/muse-glimmer-30b",
-    "weighted_avg_input_price_usd_per_1m": 0.0711,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0751,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "meta/muse-glimmer-30b-20260810"
   },
@@ -1660,8 +1702,8 @@
   },
   {
     "model_id": "meta/muse-spark-1.1",
-    "weighted_avg_input_price_usd_per_1m": 0.2531,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3942,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "meta/muse-spark-1.1-20260709"
   },
@@ -1681,8 +1723,8 @@
   },
   {
     "model_id": "meta/muse-spark-1.3",
-    "weighted_avg_input_price_usd_per_1m": 0.4123,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3556,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "meta/muse-spark-1.3-20260902"
   },
@@ -1695,15 +1737,15 @@
   },
   {
     "model_id": "meta/muse-spark-open",
-    "weighted_avg_input_price_usd_per_1m": 0.2609,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2137,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "meta/muse-spark-open-20261015"
   },
   {
     "model_id": "meta/muse-wonder",
-    "weighted_avg_input_price_usd_per_1m": 0.5383,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4281,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "meta/muse-wonder-20261012"
   },
@@ -1765,8 +1807,8 @@
   },
   {
     "model_id": "minimax/minimax-m2.5",
-    "weighted_avg_input_price_usd_per_1m": 0.1063,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0961,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "minimax/minimax-m2.5-20260211"
   },
@@ -1793,8 +1835,8 @@
   },
   {
     "model_id": "minimax/minimax-m3",
-    "weighted_avg_input_price_usd_per_1m": 0.0696,
-    "weighted_price_fetched_at": "2026-11-23T08:58:31Z",
+    "weighted_avg_input_price_usd_per_1m": 0.064,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "minimax/minimax-m3-20260531"
   },
@@ -1827,9 +1869,16 @@
     "permaslug": null
   },
   {
+    "model_id": "minimax/minimax-m4",
+    "weighted_avg_input_price_usd_per_1m": 0.0859,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": "minimax/minimax-m4-20261203"
+  },
+  {
     "model_id": "mistralai/codestral-2508",
-    "weighted_avg_input_price_usd_per_1m": 0.0538,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.132,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "mistralai/codestral-2508"
   },
@@ -1863,15 +1912,15 @@
   },
   {
     "model_id": "mistralai/ministral-14b-2512",
-    "weighted_avg_input_price_usd_per_1m": 0.1095,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1404,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "mistralai/ministral-14b-2512"
   },
   {
     "model_id": "mistralai/ministral-3b-2512",
-    "weighted_avg_input_price_usd_per_1m": 0.0601,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0486,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "mistralai/ministral-3b-2512"
   },
@@ -1884,8 +1933,8 @@
   },
   {
     "model_id": "mistralai/ministral-8b-2512",
-    "weighted_avg_input_price_usd_per_1m": 0.068,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1039,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "mistralai/ministral-8b-2512"
   },
@@ -1895,6 +1944,20 @@
     "weighted_price_fetched_at": "2026-08-31T07:01:14Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": null
+  },
+  {
+    "model_id": "mistralai/mistral-5-flash",
+    "weighted_avg_input_price_usd_per_1m": 0.0151,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": "mistralai/mistral-5-flash-20261217"
+  },
+  {
+    "model_id": "mistralai/mistral-5-nano",
+    "weighted_avg_input_price_usd_per_1m": 0.0089,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": "mistralai/mistral-5-nano-20261217"
   },
   {
     "model_id": "mistralai/mistral-7b-instruct-v0.1",
@@ -1926,8 +1989,8 @@
   },
   {
     "model_id": "mistralai/mistral-large-2512",
-    "weighted_avg_input_price_usd_per_1m": 0.4099,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4396,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "mistralai/mistral-large-2512"
   },
@@ -1940,8 +2003,8 @@
   },
   {
     "model_id": "mistralai/mistral-large-4-0",
-    "weighted_avg_input_price_usd_per_1m": 0.1119,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1959,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "mistralai/mistral-large-4-0-20261006"
   },
@@ -2003,8 +2066,8 @@
   },
   {
     "model_id": "mistralai/mistral-small-2603",
-    "weighted_avg_input_price_usd_per_1m": 0.1216,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0726,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "mistralai/mistral-small-2603"
   },
@@ -2024,8 +2087,8 @@
   },
   {
     "model_id": "mistralai/mistral-small-3.2-24b-instruct",
-    "weighted_avg_input_price_usd_per_1m": 0.0839,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0793,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "mistralai/mistral-small-3.2-24b-instruct-2506"
   },
@@ -2052,8 +2115,8 @@
   },
   {
     "model_id": "mistralai/voxtral-small-24b-2507",
-    "weighted_avg_input_price_usd_per_1m": 4.5737,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 9.8926,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "mistralai/voxtral-small-24b-2507"
   },
@@ -2094,22 +2157,22 @@
   },
   {
     "model_id": "moonshotai/kimi-k2.5",
-    "weighted_avg_input_price_usd_per_1m": 0.4064,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3422,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "moonshotai/kimi-k2.5-0127"
   },
   {
     "model_id": "moonshotai/kimi-k2.6",
-    "weighted_avg_input_price_usd_per_1m": 0.3466,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4573,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "moonshotai/kimi-k2.6-20260420"
   },
   {
     "model_id": "moonshotai/kimi-k2.7-code",
-    "weighted_avg_input_price_usd_per_1m": 0.2688,
-    "weighted_price_fetched_at": "2026-11-30T09:49:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2858,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "moonshotai/kimi-k2.7-code-20260612"
   },
@@ -2122,15 +2185,15 @@
   },
   {
     "model_id": "moonshotai/kimi-k3",
-    "weighted_avg_input_price_usd_per_1m": 0.3099,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3571,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "moonshotai/kimi-k3-20260715"
   },
   {
     "model_id": "moonshotai/kimi-k3.1-pro",
-    "weighted_avg_input_price_usd_per_1m": 0.3145,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3323,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "moonshotai/kimi-k3.1-pro-20261023"
   },
@@ -2241,8 +2304,8 @@
   },
   {
     "model_id": "nousresearch/hermes-4-405b",
-    "weighted_avg_input_price_usd_per_1m": 0.4691,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4625,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "nousresearch/hermes-4-405b"
   },
@@ -2262,8 +2325,8 @@
   },
   {
     "model_id": "nvidia/nemotron-3-nano-30b-a3b",
-    "weighted_avg_input_price_usd_per_1m": 0.039,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0482,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "nvidia/nemotron-3-nano-30b-a3b"
   },
@@ -2283,8 +2346,8 @@
   },
   {
     "model_id": "nvidia/nemotron-3-super-120b-a12b",
-    "weighted_avg_input_price_usd_per_1m": 0.0699,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.076,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "nvidia/nemotron-3-super-120b-a12b-20230311"
   },
@@ -2297,8 +2360,8 @@
   },
   {
     "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
-    "weighted_avg_input_price_usd_per_1m": 0.1659,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2095,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "nvidia/nemotron-3-ultra-550b-a55b-20260604"
   },
@@ -2332,8 +2395,8 @@
   },
   {
     "model_id": "nvidia/nemotron-3.5-lightning",
-    "weighted_avg_input_price_usd_per_1m": 0.0132,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0089,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "nvidia/nemotron-3.5-lightning-20260807"
   },
@@ -2346,8 +2409,8 @@
   },
   {
     "model_id": "nvidia/nemotron-3.5-super-vl",
-    "weighted_avg_input_price_usd_per_1m": 0.0507,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0316,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "nvidia/nemotron-3.5-super-vl-20261015"
   },
@@ -2465,15 +2528,15 @@
   },
   {
     "model_id": "openai/gpt-4.1",
-    "weighted_avg_input_price_usd_per_1m": 1.374,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.4754,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-4.1-2025-04-14"
   },
   {
     "model_id": "openai/gpt-4.1-mini",
-    "weighted_avg_input_price_usd_per_1m": 0.282,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2731,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-4.1-mini-2025-04-14"
   },
@@ -2486,8 +2549,8 @@
   },
   {
     "model_id": "openai/gpt-4.1-nano",
-    "weighted_avg_input_price_usd_per_1m": 0.0743,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.08,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-4.1-nano-2025-04-14"
   },
@@ -2507,8 +2570,8 @@
   },
   {
     "model_id": "openai/gpt-4o",
-    "weighted_avg_input_price_usd_per_1m": 2.0158,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 2.1075,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-4o"
   },
@@ -2521,15 +2584,15 @@
   },
   {
     "model_id": "openai/gpt-4o-2024-08-06",
-    "weighted_avg_input_price_usd_per_1m": 2.36,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 2.3055,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-4o-2024-08-06"
   },
   {
     "model_id": "openai/gpt-4o-2024-11-20",
-    "weighted_avg_input_price_usd_per_1m": 1.7146,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.5751,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-4o-2024-11-20"
   },
@@ -2542,15 +2605,15 @@
   },
   {
     "model_id": "openai/gpt-4o-mini",
-    "weighted_avg_input_price_usd_per_1m": 0.1195,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.124,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-4o-mini"
   },
   {
     "model_id": "openai/gpt-4o-mini-2024-07-18",
-    "weighted_avg_input_price_usd_per_1m": 0.1147,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1178,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-4o-mini-2024-07-18"
   },
@@ -2584,8 +2647,8 @@
   },
   {
     "model_id": "openai/gpt-5",
-    "weighted_avg_input_price_usd_per_1m": 0.7184,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.7487,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5-2025-08-07"
   },
@@ -2626,8 +2689,8 @@
   },
   {
     "model_id": "openai/gpt-5-mini",
-    "weighted_avg_input_price_usd_per_1m": 0.1185,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1419,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5-mini-2025-08-07"
   },
@@ -2640,8 +2703,8 @@
   },
   {
     "model_id": "openai/gpt-5-nano",
-    "weighted_avg_input_price_usd_per_1m": 0.0343,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0383,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5-nano-2025-08-07"
   },
@@ -2668,8 +2731,8 @@
   },
   {
     "model_id": "openai/gpt-5.1",
-    "weighted_avg_input_price_usd_per_1m": 0.5244,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.5485,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.1-20251113"
   },
@@ -2682,22 +2745,22 @@
   },
   {
     "model_id": "openai/gpt-5.1-codex",
-    "weighted_avg_input_price_usd_per_1m": 0.2175,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4539,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.1-codex-20251113"
   },
   {
     "model_id": "openai/gpt-5.1-codex-max",
-    "weighted_avg_input_price_usd_per_1m": 0.7532,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3862,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.1-codex-max-20251204"
   },
   {
     "model_id": "openai/gpt-5.1-codex-mini",
-    "weighted_avg_input_price_usd_per_1m": 0.0475,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1895,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.1-codex-mini-20251113"
   },
@@ -2710,8 +2773,8 @@
   },
   {
     "model_id": "openai/gpt-5.2",
-    "weighted_avg_input_price_usd_per_1m": 0.9511,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.0753,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.2-20251211"
   },
@@ -2724,8 +2787,8 @@
   },
   {
     "model_id": "openai/gpt-5.2-codex",
-    "weighted_avg_input_price_usd_per_1m": 0.5894,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4895,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.2-codex-20260114"
   },
@@ -2759,29 +2822,29 @@
   },
   {
     "model_id": "openai/gpt-5.3-codex",
-    "weighted_avg_input_price_usd_per_1m": 0.3601,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.412,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.3-codex-20260224"
   },
   {
     "model_id": "openai/gpt-5.4",
-    "weighted_avg_input_price_usd_per_1m": 1.392,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.2535,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.4-20260305"
   },
   {
     "model_id": "openai/gpt-5.4-image-2",
-    "weighted_avg_input_price_usd_per_1m": 7.8534,
-    "weighted_price_fetched_at": "2026-11-09T07:55:10Z",
+    "weighted_avg_input_price_usd_per_1m": 7.6041,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.4-image-2-20260421"
   },
   {
     "model_id": "openai/gpt-5.4-mini",
-    "weighted_avg_input_price_usd_per_1m": 0.425,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2306,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.4-mini-20260317"
   },
@@ -2794,8 +2857,8 @@
   },
   {
     "model_id": "openai/gpt-5.4-nano",
-    "weighted_avg_input_price_usd_per_1m": 0.139,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1328,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.4-nano-20260317"
   },
@@ -2808,8 +2871,8 @@
   },
   {
     "model_id": "openai/gpt-5.4-pro",
-    "weighted_avg_input_price_usd_per_1m": 42.5312,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 30.0,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.4-pro-20260305"
   },
@@ -2829,8 +2892,8 @@
   },
   {
     "model_id": "openai/gpt-5.5",
-    "weighted_avg_input_price_usd_per_1m": 1.9165,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.9483,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.5-20260423"
   },
@@ -2857,8 +2920,8 @@
   },
   {
     "model_id": "openai/gpt-5.6-luna",
-    "weighted_avg_input_price_usd_per_1m": 0.1425,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1177,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.6-luna-20260709"
   },
@@ -2885,15 +2948,15 @@
   },
   {
     "model_id": "openai/gpt-5.6-sol",
-    "weighted_avg_input_price_usd_per_1m": 1.596,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.2029,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.6-sol-20260709"
   },
   {
     "model_id": "openai/gpt-5.6-sol-pro",
-    "weighted_avg_input_price_usd_per_1m": 2.0714,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.8961,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.6-sol-pro-20260709"
   },
@@ -2913,15 +2976,15 @@
   },
   {
     "model_id": "openai/gpt-5.6-terra",
-    "weighted_avg_input_price_usd_per_1m": 1.0364,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.9645,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.6-terra-20260709"
   },
   {
     "model_id": "openai/gpt-5.6-terra-pro",
-    "weighted_avg_input_price_usd_per_1m": 1.2977,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.1221,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-5.6-terra-pro-20260709"
   },
@@ -2948,15 +3011,15 @@
   },
   {
     "model_id": "openai/gpt-6-astra",
-    "weighted_avg_input_price_usd_per_1m": 2.2161,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 2.1631,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6-astra-20260903"
   },
   {
     "model_id": "openai/gpt-6-astra-pro",
-    "weighted_avg_input_price_usd_per_1m": 5.0393,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 7.3676,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6-astra-pro-20260903"
   },
@@ -2976,15 +3039,15 @@
   },
   {
     "model_id": "openai/gpt-6-luna",
-    "weighted_avg_input_price_usd_per_1m": 0.0395,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0466,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6-luna-20260922"
   },
   {
     "model_id": "openai/gpt-6-luna-pro",
-    "weighted_avg_input_price_usd_per_1m": 0.0364,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.033,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6-luna-pro-20260922"
   },
@@ -3004,15 +3067,15 @@
   },
   {
     "model_id": "openai/gpt-6-sol",
-    "weighted_avg_input_price_usd_per_1m": 0.5501,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.7271,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6-sol-20260922"
   },
   {
     "model_id": "openai/gpt-6-sol-pro",
-    "weighted_avg_input_price_usd_per_1m": 0.5851,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2751,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6-sol-pro-20260922"
   },
@@ -3032,15 +3095,15 @@
   },
   {
     "model_id": "openai/gpt-6.1-sol",
-    "weighted_avg_input_price_usd_per_1m": 0.403,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3748,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6.1-sol-20260929"
   },
   {
     "model_id": "openai/gpt-6.1-sol-pro",
-    "weighted_avg_input_price_usd_per_1m": 0.488,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4317,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6.1-sol-pro-20260929"
   },
@@ -3060,15 +3123,15 @@
   },
   {
     "model_id": "openai/gpt-6.1-terra",
-    "weighted_avg_input_price_usd_per_1m": 0.2368,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2682,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6.1-terra-20261026"
   },
   {
     "model_id": "openai/gpt-6.1-terra-pro",
-    "weighted_avg_input_price_usd_per_1m": 0.2078,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4844,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6.1-terra-pro-20261026"
   },
@@ -3088,43 +3151,43 @@
   },
   {
     "model_id": "openai/gpt-6.2-astra",
-    "weighted_avg_input_price_usd_per_1m": 1.1529,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.2624,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6.2-astra-20261117"
   },
   {
     "model_id": "openai/gpt-6.2-astra-pro",
-    "weighted_avg_input_price_usd_per_1m": 2.9598,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 5.2547,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6.2-astra-pro-20261117"
   },
   {
     "model_id": "openai/gpt-6.2-sol",
-    "weighted_avg_input_price_usd_per_1m": 0.3319,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3151,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6.2-sol-20261117"
   },
   {
     "model_id": "openai/gpt-6.2-sol-pro",
-    "weighted_avg_input_price_usd_per_1m": 0.5096,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.392,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6.2-sol-pro-20261117"
   },
   {
     "model_id": "openai/gpt-6.3-astra",
-    "weighted_avg_input_price_usd_per_1m": 1.2291,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.4099,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-6.3-astra-20261211"
   },
   {
     "model_id": "openai/gpt-audio",
-    "weighted_avg_input_price_usd_per_1m": 8.5806,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 10.1203,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-audio"
   },
@@ -3137,15 +3200,15 @@
   },
   {
     "model_id": "openai/gpt-chat-latest",
-    "weighted_avg_input_price_usd_per_1m": 1.7425,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 2.1286,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-chat-latest-20260505"
   },
   {
     "model_id": "openai/gpt-oss-120b",
-    "weighted_avg_input_price_usd_per_1m": 0.139,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1346,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-oss-120b"
   },
@@ -3165,8 +3228,8 @@
   },
   {
     "model_id": "openai/gpt-oss-20b",
-    "weighted_avg_input_price_usd_per_1m": 0.0436,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0464,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-oss-20b"
   },
@@ -3186,8 +3249,8 @@
   },
   {
     "model_id": "openai/gpt-oss-safeguard-20b",
-    "weighted_avg_input_price_usd_per_1m": 0.1148,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1028,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "openai/gpt-oss-safeguard-20b"
   },
@@ -3493,6 +3556,13 @@
     "permaslug": "prime-intellect/intellect-3-20251126"
   },
   {
+    "model_id": "prime-intellect/intellect-4",
+    "weighted_avg_input_price_usd_per_1m": 0.0141,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": "prime-intellect/intellect-4-20261218"
+  },
+  {
     "model_id": "prism-ml/ternary-bonsai-2-27b",
     "weighted_avg_input_price_usd_per_1m": 0.0745,
     "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
@@ -3501,8 +3571,8 @@
   },
   {
     "model_id": "prism-ml/ternary-bonsai-2-9b",
-    "weighted_avg_input_price_usd_per_1m": 0.0663,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0751,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "prism-ml/ternary-bonsai-2-9b-20261015"
   },
@@ -3536,8 +3606,8 @@
   },
   {
     "model_id": "qwen/qwen-plus",
-    "weighted_avg_input_price_usd_per_1m": 0.1385,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1903,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen-plus-2025-01-25"
   },
@@ -3578,15 +3648,15 @@
   },
   {
     "model_id": "qwen/qwen2.5-vl-72b-instruct",
-    "weighted_avg_input_price_usd_per_1m": 0.7164,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.7063,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen2.5-vl-72b-instruct"
   },
   {
     "model_id": "qwen/qwen3-14b",
-    "weighted_avg_input_price_usd_per_1m": 0.1492,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1288,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3-14b-04-28"
   },
@@ -3599,8 +3669,8 @@
   },
   {
     "model_id": "qwen/qwen3-235b-a22b-2507",
-    "weighted_avg_input_price_usd_per_1m": 0.1,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0969,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3-235b-a22b-07-25"
   },
@@ -3620,8 +3690,8 @@
   },
   {
     "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
-    "weighted_avg_input_price_usd_per_1m": 0.096,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0974,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3-30b-a3b-instruct-2507"
   },
@@ -3634,8 +3704,8 @@
   },
   {
     "model_id": "qwen/qwen3-32b",
-    "weighted_avg_input_price_usd_per_1m": 0.0883,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0903,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3-32b-04-28"
   },
@@ -3648,22 +3718,22 @@
   },
   {
     "model_id": "qwen/qwen3-coder",
-    "weighted_avg_input_price_usd_per_1m": 0.152,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.148,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3-coder-480b-a35b-07-25"
   },
   {
     "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
-    "weighted_avg_input_price_usd_per_1m": 0.1288,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1445,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3-coder-30b-a3b-instruct"
   },
   {
     "model_id": "qwen/qwen3-coder-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.1775,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1356,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3-coder-flash"
   },
@@ -3704,8 +3774,8 @@
   },
   {
     "model_id": "qwen/qwen3-next-80b-a3b-instruct",
-    "weighted_avg_input_price_usd_per_1m": 0.0923,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0897,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3-next-80b-a3b-instruct-2509"
   },
@@ -3739,8 +3809,8 @@
   },
   {
     "model_id": "qwen/qwen3-vl-30b-a3b-instruct",
-    "weighted_avg_input_price_usd_per_1m": 0.1537,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1516,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3-vl-30b-a3b-instruct"
   },
@@ -3760,8 +3830,8 @@
   },
   {
     "model_id": "qwen/qwen3-vl-8b-instruct",
-    "weighted_avg_input_price_usd_per_1m": 0.1915,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1988,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3-vl-8b-instruct"
   },
@@ -3781,29 +3851,29 @@
   },
   {
     "model_id": "qwen/qwen3.5-27b",
-    "weighted_avg_input_price_usd_per_1m": 0.2098,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1821,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.5-27b-20260224"
   },
   {
     "model_id": "qwen/qwen3.5-35b-a3b",
-    "weighted_avg_input_price_usd_per_1m": 0.0934,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1411,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.5-35b-a3b-20260224"
   },
   {
     "model_id": "qwen/qwen3.5-397b-a17b",
-    "weighted_avg_input_price_usd_per_1m": 0.3637,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3505,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.5-397b-a17b-20260216"
   },
   {
     "model_id": "qwen/qwen3.5-9b",
-    "weighted_avg_input_price_usd_per_1m": 0.1049,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0736,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.5-9b-20260310"
   },
@@ -3823,36 +3893,36 @@
   },
   {
     "model_id": "qwen/qwen3.5-plus-02-15",
-    "weighted_avg_input_price_usd_per_1m": 0.2682,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2613,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.5-plus-20260216"
   },
   {
     "model_id": "qwen/qwen3.5-plus-20260420",
-    "weighted_avg_input_price_usd_per_1m": 0.2896,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0687,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.5-plus-20260420"
   },
   {
     "model_id": "qwen/qwen3.6-27b",
-    "weighted_avg_input_price_usd_per_1m": 0.2614,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2418,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.6-27b-20260422"
   },
   {
     "model_id": "qwen/qwen3.6-35b-a3b",
-    "weighted_avg_input_price_usd_per_1m": 0.1013,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.107,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.6-35b-a3b-20260415"
   },
   {
     "model_id": "qwen/qwen3.6-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.2327,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2128,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.6-flash"
   },
@@ -3865,8 +3935,8 @@
   },
   {
     "model_id": "qwen/qwen3.6-plus",
-    "weighted_avg_input_price_usd_per_1m": 0.315,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2934,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.6-plus-04-02"
   },
@@ -3879,15 +3949,15 @@
   },
   {
     "model_id": "qwen/qwen3.7-max",
-    "weighted_avg_input_price_usd_per_1m": 0.6876,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.5663,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.7-max-20260520"
   },
   {
     "model_id": "qwen/qwen3.7-plus",
-    "weighted_avg_input_price_usd_per_1m": 0.1837,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.192,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.7-plus-20260602"
   },
@@ -3900,8 +3970,8 @@
   },
   {
     "model_id": "qwen/qwen3.8-2.4t-a95b",
-    "weighted_avg_input_price_usd_per_1m": 0.3347,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.5559,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.8-2.4t-a95b-20260812"
   },
@@ -3914,8 +3984,8 @@
   },
   {
     "model_id": "qwen/qwen3.8-27b",
-    "weighted_avg_input_price_usd_per_1m": 0.0748,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0856,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.8-27b-20260814"
   },
@@ -3927,11 +3997,25 @@
     "permaslug": null
   },
   {
+    "model_id": "qwen/qwen3.8-27b:tee",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": null
+  },
+  {
     "model_id": "qwen/qwen3.8-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.0645,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0713,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.8-flash-20260826"
+  },
+  {
+    "model_id": "qwen/qwen3.8-flash-next",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": "qwen/qwen3.8-flash-next-20260826"
   },
   {
     "model_id": "qwen/qwen3.8-max",
@@ -3942,36 +4026,43 @@
   },
   {
     "model_id": "qwen/qwen3.8-max-0902",
-    "weighted_avg_input_price_usd_per_1m": 0.5154,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4014,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.8-max-20260902"
   },
   {
     "model_id": "qwen/qwen3.8-max-prime",
-    "weighted_avg_input_price_usd_per_1m": 0.9976,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.8493,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.8-max-prime-20260923"
   },
   {
     "model_id": "qwen/qwen3.8-omni-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.073,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0676,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen3.8-omni-flash-20260918"
   },
   {
     "model_id": "qwen/qwen4-35b-a3b",
-    "weighted_avg_input_price_usd_per_1m": 0.0143,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0097,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "qwen/qwen4-35b-a3b-20261203"
   },
   {
+    "model_id": "qwen/qwen4-35b-a3b:tee",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": null
+  },
+  {
     "model_id": "radixark/daisyrose-27b",
-    "weighted_avg_input_price_usd_per_1m": 0.0481,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0551,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "radixark/daisyrose-27b-20261120"
   },
@@ -3984,8 +4075,8 @@
   },
   {
     "model_id": "reflection/beam-1.0-501b-a23b",
-    "weighted_avg_input_price_usd_per_1m": 0.0883,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0722,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "reflection/beam-1.0-501b-a23b-20261016"
   },
@@ -4019,36 +4110,36 @@
   },
   {
     "model_id": "ricursiveai/ripple-65b-preview",
-    "weighted_avg_input_price_usd_per_1m": 0.1251,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.156,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "ricursiveai/ripple-65b-preview-20261104"
   },
   {
     "model_id": "sakana/fugu-max",
-    "weighted_avg_input_price_usd_per_1m": 0.3182,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3794,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "sakana/fugu-max-20260911"
   },
   {
     "model_id": "sakana/fugu-ultra",
-    "weighted_avg_input_price_usd_per_1m": 2.8927,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 2.962,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "sakana/fugu-ultra-20260615"
   },
   {
     "model_id": "sakana/fugu-ultra-v2",
-    "weighted_avg_input_price_usd_per_1m": 8.2077,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 2.7179,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "sakana/fugu-ultra-v2-20260911"
   },
   {
     "model_id": "sakana/sakana-namazu",
-    "weighted_avg_input_price_usd_per_1m": 1.1043,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.4478,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "sakana/namazu-20260811"
   },
@@ -4102,6 +4193,13 @@
     "permaslug": "scaledown/summarize-20260928"
   },
   {
+    "model_id": "scaledown/toolcall-fast:free",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": null
+  },
+  {
     "model_id": "scaledown/toolcall:free",
     "weighted_avg_input_price_usd_per_1m": null,
     "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
@@ -4138,8 +4236,8 @@
   },
   {
     "model_id": "stepfun/step-3.7-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.0556,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0506,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "stepfun/step-3.7-flash-20260528"
   },
@@ -4215,15 +4313,15 @@
   },
   {
     "model_id": "tencent/hy4",
-    "weighted_avg_input_price_usd_per_1m": 0.0475,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0651,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "tencent/hy4-20261104"
   },
   {
     "model_id": "tencent/hy4-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.0081,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0063,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "tencent/hy4-flash-20261116"
   },
@@ -4236,8 +4334,8 @@
   },
   {
     "model_id": "thedrummer/cydonia-24b-v4.1",
-    "weighted_avg_input_price_usd_per_1m": 0.2808,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2764,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "thedrummer/cydonia-24b-v4.1"
   },
@@ -4250,8 +4348,8 @@
   },
   {
     "model_id": "thedrummer/skyfall-36b-v2",
-    "weighted_avg_input_price_usd_per_1m": 0.3732,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3686,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "thedrummer/skyfall-36b-v2"
   },
@@ -4264,29 +4362,36 @@
   },
   {
     "model_id": "thinkingmachines/inkling",
-    "weighted_avg_input_price_usd_per_1m": 0.3665,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3122,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "thinkingmachines/inkling-20260715"
   },
   {
     "model_id": "thinkingmachines/inkling-2-mini",
-    "weighted_avg_input_price_usd_per_1m": 0.022,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0182,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "thinkingmachines/inkling-2-mini-20261120"
   },
   {
     "model_id": "thinkingmachines/inkling-2-small",
-    "weighted_avg_input_price_usd_per_1m": 0.0443,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0408,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "thinkingmachines/inkling-2-small-20261107"
   },
   {
+    "model_id": "thinkingmachines/inkling-2-small:tee",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": null
+  },
+  {
     "model_id": "thinkingmachines/inkling-small",
-    "weighted_avg_input_price_usd_per_1m": 0.2678,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2455,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "thinkingmachines/inkling-small-20260730"
   },
@@ -4320,8 +4425,8 @@
   },
   {
     "model_id": "tngtech/deepseek-r1t2-chimera",
-    "weighted_avg_input_price_usd_per_1m": 0.9573,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.9733,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "tngtech/deepseek-r1t2-chimera"
   },
@@ -4390,8 +4495,8 @@
   },
   {
     "model_id": "upstage/solar-pro4",
-    "weighted_avg_input_price_usd_per_1m": 0.0693,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0682,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "upstage/solar-pro4-20260810"
   },
@@ -4453,22 +4558,22 @@
   },
   {
     "model_id": "x-ai/grok-4.20",
-    "weighted_avg_input_price_usd_per_1m": 0.6493,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.625,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "x-ai/grok-4.20-20260309"
   },
   {
     "model_id": "x-ai/grok-4.20-multi-agent",
-    "weighted_avg_input_price_usd_per_1m": 0.8408,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.5137,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "x-ai/grok-4.20-multi-agent-20260309"
   },
   {
     "model_id": "x-ai/grok-4.3",
-    "weighted_avg_input_price_usd_per_1m": 0.8631,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.9628,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "x-ai/grok-4.3-20260430"
   },
@@ -4481,22 +4586,22 @@
   },
   {
     "model_id": "x-ai/grok-4.5",
-    "weighted_avg_input_price_usd_per_1m": 0.8392,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.0206,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "x-ai/grok-4.5-20260708"
   },
   {
     "model_id": "x-ai/grok-4.6",
-    "weighted_avg_input_price_usd_per_1m": 1.1262,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 1.1539,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "x-ai/grok-4.6-20260810"
   },
   {
     "model_id": "x-ai/grok-4.7",
-    "weighted_avg_input_price_usd_per_1m": 0.9421,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.8475,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "x-ai/grok-4.7-20260916"
   },
@@ -4558,22 +4663,22 @@
   },
   {
     "model_id": "xiaomi/mimo-v2.6-flash-mopd",
-    "weighted_avg_input_price_usd_per_1m": 0.1418,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2899,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "xiaomi/mimo-v2.6-flash-mopd-20260927"
   },
   {
     "model_id": "xiaomi/mimo-v2.6-pro",
-    "weighted_avg_input_price_usd_per_1m": 0.0761,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0806,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "xiaomi/mimo-v2.6-pro-20260921"
   },
   {
     "model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
-    "weighted_avg_input_price_usd_per_1m": 0.2605,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.19,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "xiaomi/mimo-v2.6-pro-ultraspeed-20260921"
   },
@@ -4593,15 +4698,15 @@
   },
   {
     "model_id": "z-ai/glm-4.5",
-    "weighted_avg_input_price_usd_per_1m": 0.2531,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-4.5"
   },
   {
     "model_id": "z-ai/glm-4.5-air",
-    "weighted_avg_input_price_usd_per_1m": 0.0813,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0745,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-4.5-air"
   },
@@ -4614,29 +4719,29 @@
   },
   {
     "model_id": "z-ai/glm-4.5v",
-    "weighted_avg_input_price_usd_per_1m": 0.5387,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-4.5v"
   },
   {
     "model_id": "z-ai/glm-4.6",
-    "weighted_avg_input_price_usd_per_1m": 0.234,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2473,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-4.6"
   },
   {
     "model_id": "z-ai/glm-4.6v",
-    "weighted_avg_input_price_usd_per_1m": 0.282,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2094,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-4.6-20251208"
   },
   {
     "model_id": "z-ai/glm-4.7",
-    "weighted_avg_input_price_usd_per_1m": 0.2996,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2868,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-4.7-20251222"
   },
@@ -4649,29 +4754,29 @@
   },
   {
     "model_id": "z-ai/glm-5",
-    "weighted_avg_input_price_usd_per_1m": 0.3783,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4415,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-5-20260211"
   },
   {
     "model_id": "z-ai/glm-5-turbo",
-    "weighted_avg_input_price_usd_per_1m": 0.3437,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-5-turbo-20260315"
   },
   {
     "model_id": "z-ai/glm-5.1",
-    "weighted_avg_input_price_usd_per_1m": 0.5654,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.6425,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-5.1-20260406"
   },
   {
     "model_id": "z-ai/glm-5.2",
-    "weighted_avg_input_price_usd_per_1m": 0.2661,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.277,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-5.2-20260616"
   },
@@ -4691,15 +4796,15 @@
   },
   {
     "model_id": "z-ai/glm-5.3",
-    "weighted_avg_input_price_usd_per_1m": 0.1783,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.2065,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-5.3-20260816"
   },
   {
     "model_id": "z-ai/glm-5.3-flash",
-    "weighted_avg_input_price_usd_per_1m": 0.0337,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.0457,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-5.3-flash-20260826"
   },
@@ -4719,22 +4824,22 @@
   },
   {
     "model_id": "z-ai/glm-5.3-flashx",
-    "weighted_avg_input_price_usd_per_1m": 0.1088,
-    "weighted_price_fetched_at": "2026-12-07T09:47:36Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1108,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-5.3-flashx-20260918"
   },
   {
     "model_id": "z-ai/glm-5.3-flashx-legal",
-    "weighted_avg_input_price_usd_per_1m": 0.1114,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.1275,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-5.3-flashx-legal-20261102"
   },
   {
     "model_id": "z-ai/glm-5.3-prime",
-    "weighted_avg_input_price_usd_per_1m": 0.3689,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.4471,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-5.3-prime-20260921"
   },
@@ -4754,15 +4859,15 @@
   },
   {
     "model_id": "z-ai/glm-5.4",
-    "weighted_avg_input_price_usd_per_1m": 0.3306,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.3464,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-5.4-20261202"
   },
   {
     "model_id": "z-ai/glm-5v-turbo",
-    "weighted_avg_input_price_usd_per_1m": 0.9711,
-    "weighted_price_fetched_at": "2026-12-14T15:35:47Z",
+    "weighted_avg_input_price_usd_per_1m": 0.885,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "z-ai/glm-5v-turbo-20260401"
   },
@@ -4842,6 +4947,13 @@
     "weighted_price_fetched_at": "2026-07-19T10:18:35Z",
     "weighted_price_source": "openrouter_frontend_effective_pricing",
     "permaslug": "~google/gemini-flash-latest"
+  },
+  {
+    "model_id": "~google/gemini-helium-latest",
+    "weighted_avg_input_price_usd_per_1m": null,
+    "weighted_price_fetched_at": "2026-12-21T07:13:41Z",
+    "weighted_price_source": "openrouter_frontend_effective_pricing",
+    "permaslug": "~google/gemini-helium-latest"
   },
   {
     "model_id": "~google/gemini-hydrogen-latest",
